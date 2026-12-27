@@ -1,0 +1,1 @@
+{"name":"PulseVault Phase 0","short_name":"PulseVault","description":"Test-only local vault feasibility prototype","start_url":"./","display":"standalone","background_color":"#f7f4ef","theme_color":"#f7f4ef","lang":"en","scope":"./","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
